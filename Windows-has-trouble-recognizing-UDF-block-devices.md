@@ -21,3 +21,7 @@ User<sup>1</sup> | Version of format-udf<sup>2</sup> | Version of udftools/newfs
 <sup>5</sup> This will be either "Flash drive", "HDD", or "SSD"
 
 <sup>6</sup> On Debian-based OSes, this can be found with ```fdisk -l /dev/???```
+
+Currently, it looks as if it appears that Windows somehow differentiates block devices according to whether they're a Flash drive or HDD.  I fear that this is an issue with Windows itself.
+
+As a side note, using Windows to format as UDF means that the HDD is unreadable on OS X.

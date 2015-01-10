@@ -2,9 +2,13 @@ This page is meant to be a place to collect data points for [format-udf Issue #7
 
 Please fill in the below table with your own data.  Please follow the examples below, and be as complete and accurate as possible.
 
-User<sup>1</sup> | Version of format-udf<sup>2</sup> | Version of udftools/newfs_udf<sup>3</sup> | OS used to run format-udf<sup>4</sup> | Type of block device<sup>5</sup> | Total size (bytes)<sup>6</sup> | Heads<sup>6</sup> | Sectors/track<sup>6</sup> | Cylinders<sup>6</sup> | Sectors<sup>6</sup> | Logical sector size<sup>6</sup> | Physical sector size<sup>6</sup> | Minimum I/O size<sup>6</sup> | Optimal I/O size<sup>6</sup> | Result in Windows
----|---|---|---|---|---|---|---|---|---|---|---|---|---|---
-[JElchison](https://github.com/JElchison) | 1.0.0, 1.0.3 | udftools 1.0.0b3-14.2ubuntu1 | Ubuntu 14.04.1 LTS | Flash drive | 4003463168 | 124 | 62 | 1017 | 7819264 | 512 | 512 | 512 | 512 | Success
+User<sup>1</sup> | Version of format-udf<sup>2</sup> | Version of udftools/newfs_udf<sup>3</sup> | OS used to run format-udf<sup>4</sup> | Type of block device<sup>5</sup> | Manufacturer, model | Total size (bytes)<sup>6</sup> | Heads<sup>6</sup> | Sectors/track<sup>6</sup> | Cylinders<sup>6</sup> | Sectors<sup>6</sup> | Logical sector size<sup>6</sup> | Physical sector size<sup>6</sup> | Minimum I/O size<sup>6</sup> | Optimal I/O size<sup>6</sup> | Result in Windows
+---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---
+[JElchison](https://github.com/JElchison) | 1.0.0, 1.0.3 | udftools 1.0.0b3-14.2ubuntu1 | Ubuntu 14.04.1 LTS | Flash drive | Patriot XPorter XT | 4003463168 | 124 | 62 | 1017 | 7819264 | 512 | 512 | 512 | 512 | Success
+[JElchison](https://github.com/JElchison) | 1.0.3 | udftools 1.0.0b3-14.2ubuntu1 | Ubuntu 14.04.1 LTS | HDD | Seagate Expansion Desktop | 2000398929920 | 255 | 63 | 30400 | 488378645 | 4096 | 4096 | 4096 | 4096 | Failure
+[JElchison](https://github.com/JElchison) | 1.0.3 | udftools 1.0.0b3-14.2ubuntu1 | Ubuntu 14.04.1 LTS | HDD | Seagate Backup Plus | 2000398933504 | 255 | 63 | 243201 | 3907029167 | 512 | 512 | 512 | 512 | Failure
+[JElchison](https://github.com/JElchison) | 1.0.3 | udftools 1.0.0b3-14.2ubuntu1 | Ubuntu 14.04.1 LTS | HDD | MaxtorOneTouch III Mini |  |  |  |  |  |  |  |  |  | Failure
+[JElchison](https://github.com/JElchison) | 1.0.3 | udftools 1.0.0b3-14.2ubuntu1 | Ubuntu 14.04.1 LTS | Flash drive | Cruzer | 2000682496 | 62 | 62 | 1016 | 3907583 | 512 | 512 | 512 | 512 | Success
 
 <sup>1</sup> Your GitHub username. Feel free to link.
 <sup>2</sup> Please only report results on this page that use the format-udf.sh tool.

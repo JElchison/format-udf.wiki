@@ -7,7 +7,7 @@ User<sup>1</sup> | Version of format-udf<sup>2</sup> | Version of udftools/newfs
 [JElchison](https://github.com/JElchison) | 1.0.0, 1.0.3 | udftools 1.0.0b3-14.2ubuntu1 | Ubuntu 14.04.1 LTS | Flash drive | Patriot XPorter XT | 4003463168 | 124 | 62 | 1017 | 7819264 | 512 | 512 | 512 | 512 | Success
 [JElchison](https://github.com/JElchison) | 1.0.3 | udftools 1.0.0b3-14.2ubuntu1 | Ubuntu 14.04.1 LTS | HDD | Seagate Expansion Desktop | 2000398929920 | 255 | 63 | 30400 | 488378645 | 4096 | 4096 | 4096 | 4096 | Failure
 [JElchison](https://github.com/JElchison) | 1.0.3 | udftools 1.0.0b3-14.2ubuntu1 | Ubuntu 14.04.1 LTS | HDD | Seagate Backup Plus | 2000398933504 | 255 | 63 | 243201 | 3907029167 | 512 | 512 | 512 | 512 | Failure
-[JElchison](https://github.com/JElchison) | 1.0.3 | udftools 1.0.0b3-14.2ubuntu1 | Ubuntu 14.04.1 LTS | HDD | MaxtorOneTouch III Mini |  |  |  |  |  |  |  |  |  | Failure
+[JElchison](https://github.com/JElchison) | 1.0.3 | udftools 1.0.0b3-14.2ubuntu1 | Ubuntu 14.04.1 LTS | HDD | MaxtorOneTouch III Mini | 60011642880 |  |  |  | 117210240 | 512 | 512 | 512 | 512 | Failure
 [JElchison](https://github.com/JElchison) | 1.0.3 | udftools 1.0.0b3-14.2ubuntu1 | Ubuntu 14.04.1 LTS | Flash drive | SanDisk Cruzer Micro | 2000682496 | 62 | 62 | 1016 | 3907583 | 512 | 512 | 512 | 512 | Success
 
 <sup>1</sup> Your GitHub username. Feel free to link.

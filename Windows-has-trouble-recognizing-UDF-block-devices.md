@@ -11,8 +11,13 @@ User<sup>1</sup> | Version of format-udf<sup>2</sup> | Version of udftools/newfs
 [JElchison](https://github.com/JElchison) | 1.0.3 | udftools 1.0.0b3-14.2ubuntu1 | Ubuntu 14.04.1 LTS | Flash drive | SanDisk Cruzer Micro | 2000682496 | 62 | 62 | 1016 | 3907583 | 512 | 512 | 512 | 512 | Success
 
 <sup>1</sup> Your GitHub username. Feel free to link.
+
 <sup>2</sup> Please only report results on this page that use the format-udf.sh tool.
+
 <sup>3</sup> On Debian-based OSes, this can be found with ```dpkg-query -l | grep udftools```
+
 <sup>4</sup> On Debian-based OSes, this can be found with ```lsb_release -d -s```
+
 <sup>5</sup> This will be either "Flash drive", "HDD", or "SSD"
+
 <sup>6</sup> On Debian-based OSes, this can be found with ```fdisk -l /dev/???```

@@ -1,3 +1,5 @@
+**UPDATE 2015-Feb-20:  Issue #7 has been closed with format-udf 1.1.0.  This page is likely now OBE.**
+
 This page is meant to be a place to collect data points for [format-udf Issue #7](https://github.com/JElchison/format-udf/issues/7).  By aggregating data over time, it may be possible to isolate (or at least narrow) the scope of the issue.
 
 Please fill in the below table with your own data.  Please follow the examples below, and be as complete and accurate as possible.

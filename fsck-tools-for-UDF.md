@@ -26,6 +26,8 @@ There has been a UDF conformance suite made by Philips (archive is called `udfct
 
 Some pages suggest that it is obtainable through the Philips Partner Area (http://www.ip.philips.com/online-services/, free registration needed), not checked whether that's true yet.
 
+Version 1.5r4 is available in web archive and can be downloaded from: http://web.archive.org/web/20070702054203/http://www.hitech-projects.com/udf/download/
+
 ### References
 
 * https://askubuntu.com/questions/521900/fsck-tool-for-udf-filesysyem-in-14-04

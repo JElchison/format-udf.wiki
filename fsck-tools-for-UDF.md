@@ -28,6 +28,8 @@ Some pages suggest that it is obtainable through the Philips Partner Area (http:
 
 Version 1.5r4 is available in web archive and can be downloaded from: http://web.archive.org/web/20070702054203/http://www.hitech-projects.com/udf/download/
 
+Philips Parther Area was moved to https://www.lscdweb.com/ and from this site after registration is possible to download last version of udf_test 1.5r6. After registration UDF Verifier Software is available at https://www.lscdweb.com/registered/udf_verifier.html
+
 ### References
 
 * https://askubuntu.com/questions/521900/fsck-tool-for-udf-filesysyem-in-14-04
